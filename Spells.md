@@ -11,16 +11,24 @@ _by Bruno._
 * [Dark Knight](https://github.com/CorporalBruno/BrunosRealm/wiki/Dark-Knight)
 > * [Stone I DRK](https://github.com/CorporalBruno/BrunosRealm/wiki/Stone-I-DRK)
 * [Dragoon](https://github.com/CorporalBruno/BrunosRealm/wiki/Dragoon)
+> * None
 * [Monk](https://github.com/CorporalBruno/BrunosRealm/wiki/Monk)
+> * None
 * [Ninja](https://github.com/CorporalBruno/BrunosRealm/wiki/Ninja)
+> * [Utsusemi Ichi](https://github.com/CorporalBruno/BrunosRealm/wiki/Utsusemi-Ichi)
 * [Paladin](https://github.com/CorporalBruno/BrunosRealm/wiki/Paladin)
+> * [Cure I PLD](https://github.com/CorporalBruno/BrunosRealm/wiki/Cure-I-PLD)
 * [Ranger](https://github.com/CorporalBruno/BrunosRealm/wiki/Ranger)
+> * None
 * [Red Mage](https://github.com/CorporalBruno/BrunosRealm/wiki/Red-Mage)
 > * [Cure I RDM](https://github.com/CorporalBruno/BrunosRealm/wiki/Cure-I-RDM)
 > * [Dia I RDM](https://github.com/CorporalBruno/BrunosRealm/wiki/Dia-I-RDM)
 > * [Stone I RDM](https://github.com/CorporalBruno/BrunosRealm/wiki/Stone-I-RDM)
 * [Samurai](https://github.com/CorporalBruno/BrunosRealm/wiki/Samurai)
+> * None
 * [Thief](https://github.com/CorporalBruno/BrunosRealm/wiki/Thief)
+> * None
 * [Warrior](https://github.com/CorporalBruno/BrunosRealm/wiki/Warrior)
+> * None
 * [White Mage](https://github.com/CorporalBruno/BrunosRealm/wiki/White-Mage)
 > * [Cure I WHM](https://github.com/CorporalBruno/BrunosRealm/wiki/Cure-I-WHM)
