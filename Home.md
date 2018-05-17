@@ -1,6 +1,6 @@
 # Brunos Realm Minecraft Server
 ***
-Welcome to the BrunosRealm wiki! We attempt to explain the complexity that is the Brunoverse. As a player you have multitudes of things to do in Minecraft when its the original game, let alone with all the modifications from the plugins and custom scripts of the Brunoverse. 
+Welcome to the Brunos Realm wiki! We attempt to explain the complexity that is the Brunoverse. As a player you have multitudes of things to do in Minecraft when its the original game, let alone with all the modifications from the plugins and custom scripts of the Brunoverse. 
 
 Hopefully this wiki will help ease the pain. 
 ***
