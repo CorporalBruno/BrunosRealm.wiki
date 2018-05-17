@@ -5,7 +5,7 @@
 * [Quadav](https://github.com/CorporalBruno/BrunosRealm/wiki/Quadav)
 * [Yagudo](https://github.com/CorporalBruno/BrunosRealm/wiki/Yagudo)
 
-[Vanilla](https://github.com/CorporalBruno/BrunosRealm/wiki/Vanilla)
+[Vanilla Monsters](https://github.com/CorporalBruno/BrunosRealm/wiki/Vanilla-Monsters)
 * [Chicken](https://github.com/CorporalBruno/BrunosRealm/wiki/Chicken)
 * [Cow](https://github.com/CorporalBruno/BrunosRealm/wiki/Cow)
 * [Mooshroom](https://github.com/CorporalBruno/BrunosRealm/wiki/Mooshroom)
