@@ -1,1 +1,1 @@
-A footer. [Discord](https://discord.gg/X9nsNdf) [twitter/@BrunosRealm](https://twitter.com/brunosrealm)
+A footer. [Discord](https://discord.gg/X9nsNdf) - [Facebook](https://www.facebook.com/BrunosRealmMinecraftServer) - [Twitch](https://twitch.com/BrunosRealm) - [Twitter @BrunosRealm](https://twitter.com/brunosrealm) - [YouTube](https://youtube.com/brunosrealmTV)
