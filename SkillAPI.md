@@ -1,1 +1,1 @@
-Brunos Realm has a plugin called SkillAPI. There is a free version that is limited, but we use the professional version with all the bells and whistles. Like all Minecraft plugins this one is far from perfect, but it does the job well enough to execute the vision of the developers.
+Brunos Realm has a plugin called SkillAPI. Like all Minecraft plugins this one is far from perfect, but it does the job well enough to execute the vision of the developers.
