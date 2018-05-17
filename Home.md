@@ -2,17 +2,38 @@ Welcome to the BrunosRealm wiki! We attempt to explain the complexity that is th
 
 Hopefully this wiki will help ease the pain. 
 
-Players have [access to special abilities](https://github.com/CorporalBruno/BrunosRealm/wiki/Player-Classes,-Abilities,-and-Spells.) in the Brunoverse. There is custom crafting and many custom items. There are pets you can catch and train to be better. There are inventory modifications. There are roller coasters and there is a theme park. There are flight courses and parkour courses. There are multitudes of custom builds to explore and to inspire you to do great things. There are quests with deep stories. There are places to fight and test your PVP skills. There is protection for your land, builds, and chests. There are custom fish to be caught with weight and length and lore. There are fishing contests with rewards. There are build contests with rewards. There are hidden loot chests to find through out the Brunoverse. There is an in game shop and balanced economy with low prices so everyone can enjoy all that Minecraft has to offer.
+Players have [access to special abilities](https://github.com/CorporalBruno/BrunosRealm/wiki/Player-Classes,-Abilities,-and-Spells.) in the Brunoverse.
+There is custom crafting and many custom items. 
+There are pets you can catch and train to be better. 
+There are inventory modifications. 
+There are roller coasters and there is a theme park. 
+There are flight courses and parkour courses. 
+There are multitudes of custom builds to explore and to inspire you to do great things. 
+There are quests with deep stories. 
+There are places to fight and test your PVP skills. 
+There is protection for your land, builds, and chests. 
+There are custom fish to be caught with weight and length and lore. 
+There are fishing contests with rewards. 
+There are build contests with rewards. 
+There are hidden loot chests to find through out the Brunoverse. 
+There is an in game shop and balanced economy with low prices so everyone can enjoy all that Minecraft has to offer.
 ***
 General Topics:
+* [Armor](https://github.com/CorporalBruno/BrunosRealm/wiki/Armor)
+* [Flight Courses](https://github.com/CorporalBruno/BrunosRealm/wiki/Flight-Courses)
+* [Food](https://github.com/CorporalBruno/BrunosRealm/wiki/Food)
 * [Items](https://github.com/CorporalBruno/BrunosRealm/wiki/Items)
 * [Jobs](https://github.com/CorporalBruno/BrunosRealm/wiki/Jobs)
 * [Job Abilities](https://github.com/CorporalBruno/BrunosRealm/wiki/Job-Abilities)
 * [Job Traits](https://github.com/CorporalBruno/BrunosRealm/wiki/Job-Traits)
 * [1 Hour Abilities](https://github.com/CorporalBruno/BrunosRealm/wiki/1-Hour-Abilities)
 * [Magic Bursts](https://github.com/CorporalBruno/BrunosRealm/wiki/Magic-Bursts)
+* [Pets](https://github.com/CorporalBruno/BrunosRealm/wiki/Pets)
 * [Plugins](https://github.com/CorporalBruno/BrunosRealm/wiki/Plugins)
 * [Quests](https://github.com/CorporalBruno/BrunosRealm/wiki/Quests)
+* [Roller Coasters](https://github.com/CorporalBruno/BrunosRealm/wiki/Roller-Coasters)
+* [Shop](https://github.com/CorporalBruno/BrunosRealm/wiki/Shop)
 * [Spells](https://github.com/CorporalBruno/BrunosRealm/wiki/Spells)
+* [Weapons](https://github.com/CorporalBruno/BrunosRealm/wiki/Weapons)
 * [Weapon Skills](https://github.com/CorporalBruno/BrunosRealm/wiki/Weapon-Skills)
 * [Worlds](https://github.com/CorporalBruno/BrunosRealm/wiki/Worlds)
