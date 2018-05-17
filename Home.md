@@ -32,22 +32,3 @@ There are [hidden loot](https://github.com/CorporalBruno/BrunosRealm/wiki/Hidden
 
 There is an in game [shop](https://github.com/CorporalBruno/BrunosRealm/wiki/Shop) and balanced economy with low prices so everyone can enjoy all that Minecraft has to offer.
 ***
-General Topics:
-* [Armor](https://github.com/CorporalBruno/BrunosRealm/wiki/Armor)
-* [Flight Courses](https://github.com/CorporalBruno/BrunosRealm/wiki/Flight-Courses)
-* [Food](https://github.com/CorporalBruno/BrunosRealm/wiki/Food)
-* [Items](https://github.com/CorporalBruno/BrunosRealm/wiki/Items)
-* [Jobs](https://github.com/CorporalBruno/BrunosRealm/wiki/Jobs)
-* [Job Abilities](https://github.com/CorporalBruno/BrunosRealm/wiki/Job-Abilities)
-* [Job Traits](https://github.com/CorporalBruno/BrunosRealm/wiki/Job-Traits)
-* [1 Hour Abilities](https://github.com/CorporalBruno/BrunosRealm/wiki/1-Hour-Abilities)
-* [Magic Bursts](https://github.com/CorporalBruno/BrunosRealm/wiki/Magic-Bursts)
-* [Pets](https://github.com/CorporalBruno/BrunosRealm/wiki/Pets)
-* [Plugins](https://github.com/CorporalBruno/BrunosRealm/wiki/Plugins)
-* [Quests](https://github.com/CorporalBruno/BrunosRealm/wiki/Quests)
-* [Roller Coasters](https://github.com/CorporalBruno/BrunosRealm/wiki/Roller-Coasters)
-* [Shop](https://github.com/CorporalBruno/BrunosRealm/wiki/Shop)
-* [Spells](https://github.com/CorporalBruno/BrunosRealm/wiki/Spells)
-* [Weapons](https://github.com/CorporalBruno/BrunosRealm/wiki/Weapons)
-* [Weapon Skills](https://github.com/CorporalBruno/BrunosRealm/wiki/Weapon-Skills)
-* [Worlds](https://github.com/CorporalBruno/BrunosRealm/wiki/Worlds)
