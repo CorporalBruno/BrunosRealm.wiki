@@ -9,7 +9,7 @@ Brunos Realm uses a variety of plugins to make the dreams of the developers come
 * Multiverse
 * MythicMobs
 * PEX
-* SkillAPI
+* [SkillAPI](https://github.com/CorporalBruno/BrunosRealm/wiki/Plugins/SkillAPI)
 * Vault
 * Webizen
 * WolrdEdit
