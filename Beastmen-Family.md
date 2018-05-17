@@ -1,4 +1,4 @@
-# Beastmen
+# Beastmen Family
 ***
 * [Goblin](https://github.com/CorporalBruno/BrunosRealm/wiki/Goblin)
 * [Quadav](https://github.com/CorporalBruno/BrunosRealm/wiki/Quadav)
