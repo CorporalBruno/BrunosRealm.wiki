@@ -1,4 +1,4 @@
-These are the classes by Bruno.
+These are the jobs or classes that your player can be assigned while playing on Brunos Realm.
 ***
 * [Black Mage](https://github.com/CorporalBruno/BrunosRealm/wiki/Black-Mage)
 * [Dark Knight](https://github.com/CorporalBruno/BrunosRealm/wiki/Dark-Knight)
