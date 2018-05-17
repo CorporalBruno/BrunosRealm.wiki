@@ -6,11 +6,11 @@ Players have [access to special abilities](https://github.com/CorporalBruno/Brun
 
 There is custom crafting and many [custom items](https://github.com/CorporalBruno/BrunosRealm/wiki/Items). 
 
-There are pets you can catch and train to be better. 
+There are [pets](https://github.com/CorporalBruno/BrunosRealm/wiki/Pets) you can catch and train to be better. 
 
-There are inventory modifications. 
+There are [inventory modifications](https://github.com/CorporalBruno/BrunosRealm/wiki/Inventory-Management). 
 
-There are roller coasters and there is a theme park. 
+There are [roller coasters](https://github.com/CorporalBruno/BrunosRealm/wiki/Roller-Coasters) and there is a [theme park](https://github.com/CorporalBruno/BrunosRealm/wiki/Theme-Park). 
 
 There are flight courses and parkour courses. 
 
