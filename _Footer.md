@@ -1,4 +1,3 @@
-A footer.
 ***
 [Items](https://github.com/CorporalBruno/BrunosRealm/wiki/Items) - [Jobs](https://github.com/CorporalBruno/BrunosRealm/wiki/Jobs) - [Job Abilities](https://github.com/CorporalBruno/BrunosRealm/wiki/Job-Abilities) - [Job Traits](https://github.com/CorporalBruno/BrunosRealm/wiki/Job-Traits) - [1 Hour Abilities](https://github.com/CorporalBruno/BrunosRealm/wiki/1-Hour-Abilities) - [Magic Bursts](https://github.com/CorporalBruno/BrunosRealm/wiki/Magic-Bursts) - [Plugins](https://github.com/CorporalBruno/BrunosRealm/wiki/Plugins) - [Quests](https://github.com/CorporalBruno/BrunosRealm/wiki/Quests) - [Spells](https://github.com/CorporalBruno/BrunosRealm/wiki/Spells) - [Weapon Skills](https://github.com/CorporalBruno/BrunosRealm/wiki/Weapon-Skills) - [Worlds](https://github.com/CorporalBruno/BrunosRealm/wiki/Worlds)
 ***
