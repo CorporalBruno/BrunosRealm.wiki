@@ -1,0 +1,16 @@
+Brunos Realm uses a variety of plugins to make the dreams of the developers come true.
+
+* Citizens
+* Denizen
+* DiscordSRV
+* Essentials
+* FastAsyncWorldEdit
+* GriefPrevention
+* Multiverse
+* MythicMobs
+* PEX
+* SkillAPI
+* Vault
+* Webizen
+* WolrdEdit
+* WorldGuard
