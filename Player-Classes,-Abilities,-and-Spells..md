@@ -1,4 +1,4 @@
-Brunos Realm has a plugin called SkillAPI. Like all Minecraft plugins this one is far from perfect, but it does the job well enough to execute the vision of the developers.
+Brunos Realm has a plugin called SkillAPI. Like all Minecraft plugins this one is far from perfect, but it does the job well enough to execute the vision of the developers. In conjunction with Denizen and MythicMobs and Citizens we have developed a system of classes, skills, abilities, magic spells, and items that combined immerse you in the Brunoverse.
 
 Using this plugin the developers created some classes which have access to custom skills, abilities, and magic spells.
 ***
