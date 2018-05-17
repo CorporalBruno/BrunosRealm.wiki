@@ -1,1 +1,1 @@
-A footer. [twitter/@BrunosRealm](https://twitter.com/brunosrealm)
+A footer. [Discord](https://discord.gg/X9nsNdf) [twitter/@BrunosRealm](https://twitter.com/brunosrealm)
