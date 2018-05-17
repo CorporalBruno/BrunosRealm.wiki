@@ -1,9 +1,11 @@
+# Brunos Realm Minecraft Server
+***
 Welcome to the BrunosRealm wiki! We attempt to explain the complexity that is the Brunoverse. As a player you have multitudes of things to do in Minecraft when its the original game, let alone with all the modifications from the plugins and custom scripts of the Brunoverse. 
 
 Hopefully this wiki will help ease the pain. 
-
+***
 Most importantly if you are looking for the server's IP address you can add `play.brunosrealm.com` to your server list in the multiplayer section of your Minecraft client.
-
+***
 Players have [access to special abilities](https://github.com/CorporalBruno/BrunosRealm/wiki/Player-Classes,-Abilities,-and-Spells.) in the Brunoverse.
 
 There is custom crafting and many [custom items](https://github.com/CorporalBruno/BrunosRealm/wiki/Items). 
