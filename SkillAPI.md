@@ -3,7 +3,7 @@ Brunos Realm has a plugin called SkillAPI. Like all Minecraft plugins this one i
 Using this plugin the developers created some classes which have access to custom skills, abilities, and magic spells.
 ***
 * Classes
-> 1. [Black Mage](https://github.com/CorporalBruno/BrunosRealm/wiki/Black Mage)
+> 1. [Black Mage](https://github.com/CorporalBruno/BrunosRealm/wiki/Black-Mage)
 > 2. Red Mage
 > 3. White Mage
 * Skills
