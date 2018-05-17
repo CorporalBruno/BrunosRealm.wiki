@@ -1,9 +1,9 @@
 # Enemies
 ***
-[Beastmen](https://github.com/CorporalBruno/BrunosRealm/wiki/Beastmen)
-* [Goblin](https://github.com/CorporalBruno/BrunosRealm/wiki/Goblin)
-* [Quadav](https://github.com/CorporalBruno/BrunosRealm/wiki/Quadav)
-* [Yagudo](https://github.com/CorporalBruno/BrunosRealm/wiki/Yagudo)
+[Beastmen](https://github.com/CorporalBruno/BrunosRealm/wiki/Beastmen-Family)
+* [Goblin](https://github.com/CorporalBruno/BrunosRealm/wiki/Goblin-Family)
+* [Quadav](https://github.com/CorporalBruno/BrunosRealm/wiki/Quadav-Family)
+* [Yagudo](https://github.com/CorporalBruno/BrunosRealm/wiki/Yagudo-Family)
 
 [Vanilla Monsters](https://github.com/CorporalBruno/BrunosRealm/wiki/Vanilla-Monsters)
 * [Chicken](https://github.com/CorporalBruno/BrunosRealm/wiki/Chicken)
@@ -14,5 +14,5 @@
 * [Wolf](https://github.com/CorporalBruno/BrunosRealm/wiki/Wolf)
 * [Villager](https://github.com/CorporalBruno/BrunosRealm/wiki/Villager)
 
-[Vermin](https://github.com/CorporalBruno/BrunosRealm/wiki/Vermin)
-* [Crawler](https://github.com/CorporalBruno/BrunosRealm/wiki/Crawler)
+[Vermin](https://github.com/CorporalBruno/BrunosRealm/wiki/Vermin-Family)
+* [Crawler](https://github.com/CorporalBruno/BrunosRealm/wiki/Crawler-Family)
