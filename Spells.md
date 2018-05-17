@@ -1,7 +1,7 @@
 # Spells
 _by Bruno._
 ***
-
+This is a list of links to all the spells that can be learned on Brunos Realm.
 
 
 ***
