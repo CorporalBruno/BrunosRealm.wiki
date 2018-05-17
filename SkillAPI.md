@@ -23,6 +23,4 @@ Using this plugin the developers created some classes which have access to custo
 > * [Cure I WHM](https://github.com/CorporalBruno/BrunosRealm/wiki/Cure-I-WHM)
 > * [Dia I RDM](https://github.com/CorporalBruno/BrunosRealm/wiki/Dia-I-RDM)
 > * [Dia I WHM](https://github.com/CorporalBruno/BrunosRealm/wiki/Dia-I-WHM)
-> * [Stone I BLM](https://github.com/CorporalBruno/BrunosRealm/wiki/Stone-I-BLM)
-> * [Stone I DRK](https://github.com/CorporalBruno/BrunosRealm/wiki/Stone-I-DRK)
-> * [Stone I RDM](https://github.com/CorporalBruno/BrunosRealm/wiki/Stone-I-RDM)
+> * [Stone I BLM](https://github.com/CorporalBruno/BrunosRealm/wiki/Stone-I-BLM) * [Stone I DRK](https://github.com/CorporalBruno/BrunosRealm/wiki/Stone-I-DRK) * [Stone I RDM](https://github.com/CorporalBruno/BrunosRealm/wiki/Stone-I-RDM)
