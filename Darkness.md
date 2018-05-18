@@ -1,20 +1,18 @@
 # Darkness
 ***
 Darkness is a Level 3 [Skillchain](https://github.com/CorporalBruno/BrunosRealm/wiki/Skillchain) (or Renkei), composed of Darkness, Earth, Ice, and Water Elements.
-
-Formation
+***
+## Formation
 Weapon Skills, Blood Pacts, or Blue Magic w/ Chain Affinity with the proper attributes must be used in sequence to create Darkness:
-
-Gravitation ---> Distortion
-Darkness ---> Darkness
+* Gravitation ---> Distortion
+* Darkness ---> Darkness
 
 If the Darkness skillchain was not closed by a weaponskill with pure Darkness property, then a weaponskill that does have pure Darkness property can extend the chain by another Darkness Skillchain.
 
-Example:
+* Example:
 
-If Blade: Hi (Gravitation/Darkness) opens the skillchain, then Chant du Cygne (Distortion/Light) closes it, this creates a Darkness property and a Darkness (Skillchain), then Blade: Hi (Darkness) can be used again to extend the skillchain (Darkness > Darkness) to form another Darkness skillchain..
-If Chant du Cygne (Light/Distortion) opens the skillchain and Blade: Hi (Gravitation/Darkness) closes it, another Blade: Hi cannot extend it.
-This can also be done by a Blue Mage via Chain Affinity. The Unbridled Learning spell Bloodrake contains Darkness property similar to Blade: Hi, and can therefore be used to extend a darkness skillchain in a similar manner while Chain Affinity or Azure Lore are in effect.
+> If Blade: Hi (Gravitation/Darkness) opens the skillchain, then Chant du Cygne (Distortion/Light) closes it, this creates a Darkness property and a Darkness (Skillchain), then Blade: Hi (Darkness) can be used again to extend the skillchain (Darkness > Darkness) to form another Darkness skillchain..
+> If Chant du Cygne (Light/Distortion) opens the skillchain and Blade: Hi (Gravitation/Darkness) closes it, another Blade: Hi cannot extend it.
 ***
 ## Magic Burst
 The following spells will Magic Burst with Darkness:
