@@ -1,6 +1,6 @@
 # Weapon Skills
 ***
-Ninja
+[Katana](https://github.com/CorporalBruno/BrunosRealm/wiki/Katana)
 * [Blade Rin](https://github.com/CorporalBruno/BrunosRealm/wiki/Blade-Rin)
 * [Blade Retsu](https://github.com/CorporalBruno/BrunosRealm/wiki/Blade-Retsu)
 * [Blade Teki](https://github.com/CorporalBruno/BrunosRealm/wiki/Blade-Teki)
