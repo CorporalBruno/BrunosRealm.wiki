@@ -11,26 +11,26 @@ Weapon Skills, Blood Pacts, or Blue Magic w/ Chain Affinity with the proper attr
 ## Magic Burst
 The following spells will Magic Burst with Compression:
 
-Aspir
-Bio
-Bio II
-Bio III
-Blind
-Blind II
-Dispel
-Drain
-Drain II
-Howling Moon
-Kurayami: Ichi
-Kurayami: Ni
-Light Threnody
-Nightmare
-Nether Blast
-Noctohelix
-Ruinous Omen
-Sleep
-Sleep II
-Sleepga
-Sleepga II
-Soporific
-Ultimate Terror
+* Aspir
+* Bio
+* Bio II
+* Bio III
+* Blind
+* Blind II
+* Dispel
+* Drain
+* Drain II
+* Howling Moon
+* Kurayami: Ichi
+* Kurayami: Ni
+* Light Threnody
+* Nightmare
+* Nether Blast
+* Noctohelix
+* Ruinous Omen
+* Sleep
+* Sleep II
+* Sleepga
+* Sleepga II
+* Soporific
+* Ultimate Terror
