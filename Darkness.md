@@ -1,6 +1,6 @@
 # Darkness
 ***
-Darkness is a Level 3 Skillchain (or Renkei), composed of Darkness, Earth, Ice, and Water Elements.
+Darkness is a Level 3 [Skillchain](https://github.com/CorporalBruno/BrunosRealm/wiki/Skillchain) (or Renkei), composed of Darkness, Earth, Ice, and Water Elements.
 
 Formation
 Weapon Skills, Blood Pacts, or Blue Magic w/ Chain Affinity with the proper attributes must be used in sequence to create Darkness:
