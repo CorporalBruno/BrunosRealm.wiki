@@ -1,7 +1,7 @@
 # Compression
 ***
 ## Description
-Compression is a Level 1 Skillchain (or Renkei), composed of the Darkness Element.
+Compression is a Level 1 [Skillchain](https://github.com/CorporalBruno/BrunosRealm/wiki/Skillchain) (or Renkei), composed of the Darkness Element.
 ***
 ## Formation
 Weapon Skills, Blood Pacts, or Blue Magic w/ Chain Affinity with the proper attributes must be used in sequence to create Compression:
