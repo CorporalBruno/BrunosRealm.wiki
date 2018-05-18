@@ -8,6 +8,7 @@
 [Vanilla Monsters](https://github.com/CorporalBruno/BrunosRealm/wiki/Vanilla-Monsters)
 * [Chicken](https://github.com/CorporalBruno/BrunosRealm/wiki/Chicken)
 * [Cow](https://github.com/CorporalBruno/BrunosRealm/wiki/Cow)
+* [Ender Dragon](https://github.com/CorporalBruno/BrunosRealm/wiki/Ender-Dragon)
 * [Mooshroom](https://github.com/CorporalBruno/BrunosRealm/wiki/Mooshroom)
 * [Rabbit](https://github.com/CorporalBruno/BrunosRealm/wiki/Rabbit)
 * [Sheep](https://github.com/CorporalBruno/BrunosRealm/wiki/Sheep)
