@@ -23,18 +23,18 @@ Level 1 Skillchains comprise a single element and correspond to Level 1 Attribut
 For example, hitting a target resonating with the Dark-square Compression attribute, with a Weapon Skill possessing the Light-square Transfixion attribute, will produce a Light-square Transfixion skillchain, which is aligned to the element Light.
 
 Lv.1 Skillchains
-Lightning-square Impaction	→	Fire-square Liquefaction	=	Fire-square Liquefaction
-Earth-square Scission	→	Fire-square Liquefaction	=	Fire-square Liquefaction
-Water-square Reverberation	→	Lightning-square Impaction	=	Lightning-square Impaction
-Ice-square Induration	→	Lightning-square Impaction	=	Lightning-square Impaction
-Lightning-square Impaction	→	Wind-square Detonation	=	Wind-square Detonation
-Dark-square Compression	→	Wind-square Detonation	=	Wind-square Detonation
-Earth-square Scission	→	Wind-square Detonation	=	Wind-square Detonation
-Fire-square Liquefaction	→	Earth-square Scission	=	Earth-square Scission
-Wind-square Detonation	→	Earth-square Scission	=	Earth-square Scission
-Light-square Transfixion	→	Water-square Reverberation	=	Water-square Reverberation
-Earth-square Scission	→	Water-square Reverberation	=	Water-square Reverberation
-Water-square Reverberation	→	Ice-square Induration	=	Ice-square Induration
-Ice-square Induration	→	Dark-square Compression	=	Dark-square Compression
-Light-square Transfixion	→	Dark-square Compression	=	Dark-square Compression
-Dark-square Compression	→	Light-square Transfixion	=	Light-square Transfixion
+* Lightning-square Impaction	→	Fire-square Liquefaction	=	Fire-square Liquefaction
+* Earth-square Scission	→	Fire-square Liquefaction	=	Fire-square Liquefaction
+* Water-square Reverberation	→	Lightning-square Impaction	=	Lightning-square Impaction
+* Ice-square Induration	→	Lightning-square Impaction	=	Lightning-square Impaction
+* Lightning-square Impaction	→	Wind-square Detonation	=	Wind-square Detonation
+* Dark-square Compression	→	Wind-square Detonation	=	Wind-square Detonation
+* Earth-square Scission	→	Wind-square Detonation	=	Wind-square Detonation
+* Fire-square Liquefaction	→	Earth-square Scission	=	Earth-square Scission
+* Wind-square Detonation	→	Earth-square Scission	=	Earth-square Scission
+* Light-square Transfixion	→	Water-square Reverberation	=	Water-square Reverberation
+* Earth-square Scission	→	Water-square Reverberation	=	Water-square Reverberation
+* Water-square Reverberation	→	Ice-square Induration	=	Ice-square Induration
+* Ice-square Induration	→	Dark-square Compression	=	Dark-square Compression
+* Light-square Transfixion	→	Dark-square Compression	=	Dark-square Compression
+* Dark-square Compression	→	Light-square Transfixion	=	Light-square Transfixion
