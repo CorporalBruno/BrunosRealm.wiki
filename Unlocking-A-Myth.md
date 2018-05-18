@@ -13,7 +13,7 @@
 > You have accumulated 0～49 Weapon Skill Points:
 > * "I sense only a mote of energy p-p-present. You still have a long way to go, it seems."
 
-> You have accumulated more than 50 Weapon Skill Points, but less than 201 Weapon Skill Points.
+> You have accumulated more than 50 Weapon Skill Points, but less than 201 Weapon Skill Points:
 > * "Aaah, yes... I can feel a marked increase in energy compared to when I first held it. Keep up the good w-w-work, hee hee hee..."
 
 > You have 201 to 249 Weapon Skill Points:
