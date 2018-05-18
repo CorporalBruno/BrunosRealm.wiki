@@ -39,7 +39,7 @@ Lv.1 Skillchains
 * Light-square Transfixion	→	Dark-square Compression	=	Dark-square Compression
 * Dark-square Compression	→	Light-square Transfixion	=	Light-square Transfixion
 
-Level 2 Skill Chains
+# Level 2 Skill Chains
 
 A Level 2 Skillchain can do up to 60% of the damage of the closing Weapon Skill, depending on the target's Resistance to the Skillchain elements.
 
@@ -51,23 +51,23 @@ For example, hitting a target resonating with the Light-square Transfixion attri
 
 Level 2 Skillchains
 
-Invisible-squareFire-square Liquefaction	→	Invisible-squareLightning-square Impaction	=	Light-squareFire-square Fusion
+* Invisible-squareFire-square Liquefaction	→	Invisible-squareLightning-square Impaction	=	Light-squareFire-square Fusion
 
-Water-squareIce-square Distortion	→	Light-squareFire-square Fusion	=	Light-squareFire-square Fusion
+* Water-squareIce-square Distortion	→	Light-squareFire-square Fusion	=	Light-squareFire-square Fusion
 
-Invisible-squareIce-square Induration	→	Invisible-squareWater-square Reverberation	=	Lightning-squareWind-square Fragmentation
+* Invisible-squareIce-square Induration	→	Invisible-squareWater-square Reverberation	=	Lightning-squareWind-square Fragmentation
 
-Dark-squareEarth-square Gravitation	→	Lightning-squareWind-square Fragmentation	=	Lightning-squareWind-square Fragmentation
+* Dark-squareEarth-square Gravitation	→	Lightning-squareWind-square Fragmentation	=	Lightning-squareWind-square Fragmentation
 
-Invisible-squareWind-square Detonation	→	Invisible-squareDark-square Compression	=	Dark-squareEarth-square Gravitation
+* Invisible-squareWind-square Detonation	→	Invisible-squareDark-square Compression	=	Dark-squareEarth-square Gravitation
 
-Light-squareFire-square Fusion	→	Dark-squareEarth-square Gravitation	=	Dark-squareEarth-square Gravitation
+* Light-squareFire-square Fusion	→	Dark-squareEarth-square Gravitation	=	Dark-squareEarth-square Gravitation
 
-Invisible-squareLight-square Transfixion	→	Invisible-squareEarth-square Scission	=	Water-squareIce-square Distortion
+* Invisible-squareLight-square Transfixion	→	Invisible-squareEarth-square Scission	=	Water-squareIce-square Distortion
 
-Lightning-squareWind-square Fragmentation	→	Water-squareIce-square Distortion	=	Water-squareIce-square Distortion
+* Lightning-squareWind-square Fragmentation	→	Water-squareIce-square Distortion	=	Water-squareIce-square Distortion
 
-Level 3 Skill Chains
+# Level 3 Skill Chains
 
 A Level 3 Skillchain can do up to 100% of the damage of the closing Weapon Skill, depending on the target's Resistance to the Skillchain elements.
 
@@ -81,11 +81,11 @@ For example, hitting a target resonating with the Light-squareFire-square Fusion
 
 Level 3 Skillchains
 
-Light-squareFire-square Fusion	←→	Lightning-squareWind-square Fragmentation	=	Light-squareFire-squareLightning-squareWind-square Light
+* Light-squareFire-square Fusion	←→	Lightning-squareWind-square Fragmentation	=	Light-squareFire-squareLightning-squareWind-square Light
 
-Dark-squareEarth-square Gravitation	←→	Water-squareIce-square Distortion	=	Dark-squareEarth-squareWater-squareIce-square Darkness
+* Dark-squareEarth-square Gravitation	←→	Water-squareIce-square Distortion	=	Dark-squareEarth-squareWater-squareIce-square Darkness
 
-Ultimate Skillchains
+# Ultimate Skillchains
 
 Ultimate Skillchains are special Skillchains enabled by equipping an Aeonic Weapon in the main hand, and can only be performed with Aeonic Aftermath active. The level of Aftermath determines how many Weaponskills must be performed to close Radiance/Umbra; 4 with level 1, 3 with level 2, and just 2 with level 3.[1]
 
@@ -93,11 +93,11 @@ Ultimate Skillchains require both Aeonic Aftermath to be present and for the clo
 
 Ultimate Skillchains
 
-Light-squareFire-squareLightning-squareWind-square Light	→	Light-squareFire-squareLightning-squareWind-square Light	=	Light-squareFire-squareLightning-squareWind-square Radiance
+* Light-squareFire-squareLightning-squareWind-square Light	→	Light-squareFire-squareLightning-squareWind-square Light	=	Light-squareFire-squareLightning-squareWind-square Radiance
 
-Dark-squareEarth-squareWater-squareIce-square Darkness	→	Dark-squareEarth-squareWater-squareIce-square Darkness	=	Dark-squareEarth-squareWater-squareIce-square Umbra
+* Dark-squareEarth-squareWater-squareIce-square Darkness	→	Dark-squareEarth-squareWater-squareIce-square Darkness	=	Dark-squareEarth-squareWater-squareIce-square Umbra
 
-Linked Skillchains
+# Linked Skillchains
 
 A Skillchain in its simplest form comprises two Weapon Skills performed one after the other to generate the required Skillchain. The first Weapon Skill causes the target to resonate with the attributes of the Weapon Skill. The second Weapon Skill's attributes interact with the ones resonating on the target to produce the Skillchain.
 
