@@ -21,7 +21,7 @@ A Level 1 Skillchain can do up to 50% of the damage of the closing Weapon Skill,
 
 Level 1 Skillchains comprise a single element and correspond to Level 1 Attributes. Each Skillchain is the same as the closing Attribute that is used to form the Skillchain.
 For example, hitting a target resonating with the Dark-square Compression attribute, with a Weapon Skill possessing the Light-square Transfixion attribute, will produce a Light-square Transfixion skillchain, which is aligned to the element Light.
-`
+
 Lv.1 Skillchains
 Lightning-square Impaction	→	Fire-square Liquefaction	=	Fire-square Liquefaction
 Earth-square Scission	→	Fire-square Liquefaction	=	Fire-square Liquefaction
@@ -38,4 +38,3 @@ Water-square Reverberation	→	Ice-square Induration	=	Ice-square Induration
 Ice-square Induration	→	Dark-square Compression	=	Dark-square Compression
 Light-square Transfixion	→	Dark-square Compression	=	Dark-square Compression
 Dark-square Compression	→	Light-square Transfixion	=	Light-square Transfixion
-`
