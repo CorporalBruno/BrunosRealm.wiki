@@ -12,6 +12,7 @@ If the Darkness skillchain was not closed by a weaponskill with pure Darkness pr
 * Example:
 
 > If Blade: Hi (Gravitation/Darkness) opens the skillchain, then Chant du Cygne (Distortion/Light) closes it, this creates a Darkness property and a Darkness (Skillchain), then Blade: Hi (Darkness) can be used again to extend the skillchain (Darkness > Darkness) to form another Darkness skillchain..
+
 > If Chant du Cygne (Light/Distortion) opens the skillchain and Blade: Hi (Gravitation/Darkness) closes it, another Blade: Hi cannot extend it.
 ***
 ## Magic Burst
