@@ -2,8 +2,6 @@
 ***
 Through devastating magic spells, Black Mages (BLM) bring tremendous firepower to the battlefield. A Black Mage's job is simply to cast offensive spells and destroy enemies. Although they are known for their Elemental Magic, they also possess a few highly-valued utilitarian spells. In battle, Black Mages are often called upon to participate in skillchains by finishing each chain off with a magic burst, adding even more destructive power to a party's repertoire. Players starting the game as a Black Mage receive an [Onion Staff](https://github.com/CorporalBruno/BrunosRealm/wiki/Onion-Staff) and a Scroll of Stone.
 ***
-[Classes](https://github.com/CorporalBruno/BrunosRealm/wiki/Classes)
-***
 ## Job Abilities
 * Manafont - Level 1
 * Elemental Seal - Level 15
@@ -143,3 +141,4 @@ Through devastating magic spells, Black Mages (BLM) bring tremendous firepower t
 * 99	 Thunder VI +
 * 99	 Aspir III ++
 * 99	 Death +++
+***
