@@ -13,7 +13,7 @@ Through devastating magic spells, Black Mages (BLM) bring tremendous firepower t
 * Manawell - Level 95
 * Subtle Sorcery - Level 96
 ***
-##Job Traits
+## Job Traits
 * Magic Attack Bonus - Level 10
 * Clear Mind - Level 15
 * Conserve MP - Level 20
@@ -34,3 +34,113 @@ Through devastating magic spells, Black Mages (BLM) bring tremendous firepower t
 * Elemental Celerity II - Level 90
 * Magic Attack Bonus VI - Level 91
 * Magic Burst Bonus V - Level 97
+***
+## Spell List
+See Black Mage Spell List for where to find spells as well as other information.
+* 01	 Stone
+* 03	 Poison
+* 04	 Blind
+* 05	 Water
+* 07	 Bind
+* 09	 Aero
+* 10	 Bio
+* 10	 Blaze Spikes
+* 12	 Drain
+* 13	 Fire
+* 15	 Stonega
+* 16	 Shock
+* 17	 Blizzard
+* 17	 Warp
+* 18	 Rasp
+* 19	 Waterga
+* 20	 Choke
+* 20	 Ice Spikes
+* 20	 Sleep
+* 21	 Thunder
+* 22	 Frost
+* 23	 Aeroga
+* 24	 Burn
+* 24	 Poisonga
+* 25	 Aspir
+* 25	 Tractor
+* 26	 Stone II
+* 27	 Drown
+* 28	 Firaga
+* 29	 Escape
+* 30	 Shock Spikes
+* 30	 Water II
+* 31	 Sleepga
+* 32	 Blizzaga
+* 34	 Aero II
+* 35	 Bio II
+* 36	 Thundaga
+* 38	 Fire II
+* 40	 Stonega II
+* 40	 Warp II
+* 41	 Sleep II
+* 42	 Blizzard II
+* 43	 Poison II
+* 44	 Waterga II
+* 45	 Stun
+* 46	 Thunder II
+* 48	 Aeroga II
+* 50	 Freeze
+* 51	 Stone III
+* 52	 Tornado
+* 53	 Firaga II
+* 54	 Quake
+* 55	 Retrace
+* 55	 Water III
+* 56	 Burst
+* 56	 Sleepga II
+* 57	 Blizzaga II
+* 58	 Flood
+* 59	 Aero III
+* 60	 Flare
+* 61	 Thundaga II
+* 62	 Fire III
+* 63	 Stonega III
+* 64	 Blizzard III
+* 65	 Waterga III
+* 66	 Thunder III
+* 67	 Aeroga III
+* 68	 Stone IV
+* 69	 Firaga III
+* 70	 Water IV
+* 71	 Blizzaga III
+* 72	 Aero IV
+* 73	 Fire IV
+* 73	 Thundaga III
+* 74	 Blizzard IV
+* 75	 Thunder IV
+* 75	 Burst II (Merit)
+* 75	 Flare II (Merit)
+* 75	 Flood II (Merit)
+* 75	 Freeze II (Merit)
+* 75	 Quake II (Merit)
+* 75	 Tornado II (Merit)
+* 77	 Stone V
+* 80	 Water V
+* 81	 Stoneja
+* 83	 Aero V
+* 83	 Aspir II
+* 84	 Waterja
+* 85	 Break
+* 86	 Fire V
+* 87	 Aeroja
+* 89	 Blizzard V
+* 90	 Firaja
+* 92	 Thunder V
+* 93	 Blizzaja
+* 94	 Comet
+* 95	 Breakga
+* 96	 Thundaja
+* 99	 Meteor
+* 99	 Stone VI +
+* 99	 Water VI +
+* 99	 Aero VI +
+* 99	 Fire VI +
+* 99	 Blizzard VI +
+* 99	 Thunder VI +
+* 99	 Aspir III ++
+* 99	 Death +++
