@@ -36,7 +36,6 @@ Through devastating magic spells, Black Mages (BLM) bring tremendous firepower t
 * Magic Burst Bonus V - Level 97
 ***
 ## Spell List
-See Black Mage Spell List for where to find spells as well as other information.
 * 01	 Stone
 * 03	 Poison
 * 04	 Blind
