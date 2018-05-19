@@ -6,6 +6,7 @@ Brunos Realm uses a variety of plugins to make the dreams of the developers come
 * Essentials
 * FastAsyncWorldEdit
 * GriefPrevention
+* [HeadDatabase](https://github.com/CorporalBruno/BrunosRealm/wiki/Items)
 * Multiverse
 * MythicMobs
 * PEX
