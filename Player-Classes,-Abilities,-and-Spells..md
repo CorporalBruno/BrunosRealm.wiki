@@ -2,7 +2,7 @@ Brunos Realm has a plugin called SkillAPI. Like all Minecraft plugins this one i
 
 Using this plugin the developers created some classes which have access to custom skills, abilities, and magic spells.
 ***
-* [Classes](https://github.com/CorporalBruno/BrunosRealm/wiki/Classes)
+* [Jobs](https://github.com/CorporalBruno/BrunosRealm/wiki/Jobs)
 > * [Black Mage](https://github.com/CorporalBruno/BrunosRealm/wiki/Black-Mage)
 > * [Dark Knight](https://github.com/CorporalBruno/BrunosRealm/wiki/Dark-Knight)
 > * [Dragoon](https://github.com/CorporalBruno/BrunosRealm/wiki/Dragoon)
@@ -16,12 +16,6 @@ Using this plugin the developers created some classes which have access to custo
 > * [Warrior](https://github.com/CorporalBruno/BrunosRealm/wiki/Warrior)
 > * [White Mage](https://github.com/CorporalBruno/BrunosRealm/wiki/White-Mage)
 * [1 Hour Abilities](https://github.com/CorporalBruno/BrunosRealm/wiki/1-Hour-Abilities)
-> * [Mighty Strikes](https://github.com/CorporalBruno/BrunosRealm/wiki/Mighty-Strikes)
 * [Job Abilities](https://github.com/CorporalBruno/BrunosRealm/wiki/Job-Abilities)
-> * [Provoke](https://github.com/CorporalBruno/BrunosRealm/wiki/Provoke)
 * [Job Traits](https://github.com/CorporalBruno/BrunosRealm/wiki/Job-Traits)
-> * [Provoke](https://github.com/CorporalBruno/BrunosRealm/wiki/Provoke)
 * [Spells](https://github.com/CorporalBruno/BrunosRealm/wiki/Spells)
-> * [Cure I PLD](https://github.com/CorporalBruno/BrunosRealm/wiki/Cure-I-PLD) | [Cure I RDM](https://github.com/CorporalBruno/BrunosRealm/wiki/Cure-I-RDM) | [Cure I WHM](https://github.com/CorporalBruno/BrunosRealm/wiki/Cure-I-WHM)
-> * [Dia I RDM](https://github.com/CorporalBruno/BrunosRealm/wiki/Dia-I-RDM) | [Dia I WHM](https://github.com/CorporalBruno/BrunosRealm/wiki/Dia-I-WHM)
-> * [Stone I BLM](https://github.com/CorporalBruno/BrunosRealm/wiki/Stone-I-BLM) | [Stone I DRK](https://github.com/CorporalBruno/BrunosRealm/wiki/Stone-I-DRK) | [Stone I RDM](https://github.com/CorporalBruno/BrunosRealm/wiki/Stone-I-RDM)
