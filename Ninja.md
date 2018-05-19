@@ -46,3 +46,41 @@ Strict training in the forbidden arts of the Far East have transformed the Ninja
 * 95	 Daken V
 * 97	 Tactical Parry III
 * 99	 Max HP Boost V
+***
+## Ninjutsu List
+* 9	 Tonko: Ichi
+* 12	 Utsusemi: Ichi
+* 15	 Katon: Ichi
+* 15	 Hyoton: Ichi
+* 15	 Huton: Ichi
+* 15	 Doton: Ichi
+* 15	 Raiton: Ichi
+* 15	 Suiton: Ichi
+* 19	 Kurayami: Ichi
+* 23	 Hojo: Ichi
+* 25	 Monomi: Ichi
+* 27	 Dokumori: Ichi
+* 30	 Jubaku: Ichi
+* 34	 Tonko: Ni
+* 37	 Utsusemi: Ni
+* 40	 Katon: Ni
+* 40	 Hyoton: Ni
+* 40	 Huton: Ni
+* 40	 Doton: Ni
+* 40	 Raiton: Ni
+* 40	 Suiton: Ni
+* 44	 Kurayami: Ni
+* 48	 Hojo: Ni
+* 75	 Katon: San
+* 75	 Hyoton: San
+* 75	 Huton: San
+* 75	 Doton: San
+* 75	 Raiton: San
+* 75	 Suiton: San
+* 78	 Aisha: Ichi
+* 83	 Yurin: Ichi
+* 85	 Myoshu: Ichi
+* 88	 Migawari: Ichi
+* 88	 Gekka: Ichi
+* 91	 Yain: Ichi
+* 93	 Kakka: Ichi
