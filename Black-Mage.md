@@ -110,12 +110,12 @@ Through devastating magic spells, Black Mages (BLM) bring tremendous firepower t
 * 73	 Thundaga III
 * 74	 Blizzard IV
 * 75	 Thunder IV
-* 75	 Burst II (Merit)
-* 75	 Flare II (Merit)
-* 75	 Flood II (Merit)
-* 75	 Freeze II (Merit)
-* 75	 Quake II (Merit)
-* 75	 Tornado II (Merit)
+* 75	 Burst II
+* 75	 Flare II
+* 75	 Flood II
+* 75	 Freeze II
+* 75	 Quake II
+* 75	 Tornado II
 * 77	 Stone V
 * 80	 Water V
 * 81	 Stoneja
@@ -133,12 +133,12 @@ Through devastating magic spells, Black Mages (BLM) bring tremendous firepower t
 * 95	 Breakga
 * 96	 Thundaja
 * 99	 Meteor
-* 99	 Stone VI +
-* 99	 Water VI +
-* 99	 Aero VI +
-* 99	 Fire VI +
-* 99	 Blizzard VI +
-* 99	 Thunder VI +
-* 99	 Aspir III ++
-* 99	 Death +++
+* 99	 Stone VI
+* 99	 Water VI
+* 99	 Aero VI
+* 99	 Fire VI
+* 99	 Blizzard VI
+* 99	 Thunder VI
+* 99	 Aspir III
+* 99	 Death
 ***
