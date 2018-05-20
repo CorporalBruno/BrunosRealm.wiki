@@ -1,7 +1,7 @@
 # Plague Bats
 ***
 ## Family
-* [Giant Bats](https://github.com/CorporalBruno/BrunosRealm/wiki/Giant-Bat)
+* [Giant Bats](https://github.com/CorporalBruno/BrunosRealm/wiki/Giant-Bat-Family)
 
 ## Job
 * Warrior
