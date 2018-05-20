@@ -12,7 +12,7 @@
 * [Yagudo](https://github.com/CorporalBruno/BrunosRealm/wiki/Yagudo-Family)
 
 [Birds](https://github.com/CorporalBruno/BrunosRealm/wiki/Bird-Family)
-* [Giant Bats](https://github.com/CorporalBruno/BrunosRealm/wiki/Bat-Family)
+* [Giant Bats](https://github.com/CorporalBruno/BrunosRealm/wiki/Giant-Bat-Family)
 
 [Demons](https://github.com/CorporalBruno/BrunosRealm/wiki/Demon-Family)
 
