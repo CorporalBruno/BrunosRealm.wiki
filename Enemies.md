@@ -1,9 +1,21 @@
 # Enemies
 ***
+[Amorphs](https://github.com/CorporalBruno/BrunosRealm/wiki/Amorph-Family)
+
+[Aquans](https://github.com/CorporalBruno/BrunosRealm/wiki/Aquan-Family)
+
+[Arcana](https://github.com/CorporalBruno/BrunosRealm/wiki/Arcana-Family)
+
 [Beastmen](https://github.com/CorporalBruno/BrunosRealm/wiki/Beastmen-Family)
 * [Goblin](https://github.com/CorporalBruno/BrunosRealm/wiki/Goblin-Family)
 * [Quadav](https://github.com/CorporalBruno/BrunosRealm/wiki/Quadav-Family)
 * [Yagudo](https://github.com/CorporalBruno/BrunosRealm/wiki/Yagudo-Family)
+
+[Birds](https://github.com/CorporalBruno/BrunosRealm/wiki/Bird-Family)
+
+[Demons](https://github.com/CorporalBruno/BrunosRealm/wiki/Demon-Family)
+
+[Dragons](https://github.com/CorporalBruno/BrunosRealm/wiki/Dragon-Family)
 
 [Lizards](https://github.com/CorporalBruno/BrunosRealm/wiki/Lizard-Family)
 
