@@ -10,4 +10,4 @@ When defeated these bats will typically drop wings and fangs, and some will drop
 ***
 [Mouse Bat](https://github.com/CorporalBruno/BrunosRealm/wiki/Mouse-Bat)
 
-[Plague Bat](https://github.com/CorporalBruno/BrunosRealm/wiki/Plague-Bat)
+[Plague Bats](https://github.com/CorporalBruno/BrunosRealm/wiki/Plague-Bats)
