@@ -1,6 +1,6 @@
 # Bat Family
 ***
-Like their smaller counterparts, these bats are found in nearly every area of the Brunoverse – and at every level. 
+These bats are found in nearly every area of the Brunoverse. 
 
 These larger bats are trained by the Beastmen to assist their masters.
 
