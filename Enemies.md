@@ -5,6 +5,12 @@
 * [Quadav](https://github.com/CorporalBruno/BrunosRealm/wiki/Quadav-Family)
 * [Yagudo](https://github.com/CorporalBruno/BrunosRealm/wiki/Yagudo-Family)
 
+[Lizards](https://github.com/CorporalBruno/BrunosRealm/wiki/Lizard-Family)
+
+[Plantoids](https://github.com/CorporalBruno/BrunosRealm/wiki/Plantoid-Family)
+
+[Undead](https://github.com/CorporalBruno/BrunosRealm/wiki/Undead-Family)
+
 [Vanilla Monsters](https://github.com/CorporalBruno/BrunosRealm/wiki/Vanilla-Monsters)
 * [Chicken](https://github.com/CorporalBruno/BrunosRealm/wiki/Chicken)
 * [Cow](https://github.com/CorporalBruno/BrunosRealm/wiki/Cow)
