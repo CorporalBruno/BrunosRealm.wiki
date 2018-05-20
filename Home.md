@@ -12,6 +12,8 @@ There is custom crafting and many [custom items](https://github.com/CorporalBrun
 
 There are [pets](https://github.com/CorporalBruno/BrunosRealm/wiki/Pets) you can catch and train to be better. 
 
+There are custom [monsters and enemies](https://github.com/CorporalBruno/BrunosRealm/wiki/Enemies) with all sorts of different abilities to test your tactics.
+
 There are [inventory modifications](https://github.com/CorporalBruno/BrunosRealm/wiki/Inventory-Management). 
 
 There are [roller coasters](https://github.com/CorporalBruno/BrunosRealm/wiki/Roller-Coasters) and there is a [theme park](https://github.com/CorporalBruno/BrunosRealm/wiki/Theme-Park). 
