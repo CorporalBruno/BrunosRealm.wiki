@@ -2,8 +2,6 @@
 ***
 These bats are found in nearly every area of the Brunoverse. 
 
-These larger bats are trained by the Beastmen to assist their masters.
-
 They are able to enfeeble their attackers, lowering a party's attacks and defense.
 
 They are able to both [drain](https://github.com/CorporalBruno/BrunosRealm/wiki/Drain) and [aspir](https://github.com/CorporalBruno/BrunosRealm/wiki/Aspir) opponents.
