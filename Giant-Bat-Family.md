@@ -1,4 +1,4 @@
-# Bat Family
+# Giant Bat Family
 ***
 These bats are found in nearly every area of the Brunoverse. 
 
