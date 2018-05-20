@@ -1,5 +1,7 @@
 # Giant Bat Family
 ***
+Giant Bats are a subspecies of the [Bird Family](https://www.github.com/CorporalBruno/BrunosRealm/wiki/Bird-Family).
+
 These bats are found in nearly every area of the Brunoverse. 
 
 They are able to enfeeble their attackers, lowering a party's attacks and defense.
